@@ -1,0 +1,150 @@
+{
+  "identity": {
+    "name": "Wivly",
+    "vibe": "Cozy, Welcoming, Soft, Futuristic-Touch",
+    "archetype": "The Digital Living Room",
+    "principles": [
+      "Warmth over Coolness: Use warm neutrals instead of sterile grays.",
+      "Softness over Sharpness: Rounded corners, soft shadows, blur effects.",
+      "Interaction as Delight: Particles and micro-interactions make it feel alive.",
+      "Guided Experience: Don't overwhelm; guide users step-by-step."
+    ]
+  },
+  "typography": {
+    "primary_font": "Nunito",
+    "secondary_font": "Quicksand",
+    "mono_font": "JetBrains Mono",
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm font-medium tracking-wide"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@300;400;500;600&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#FDFCF8",
+      "foreground": "#4A4036",
+      "primary": "#8DA399",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#E6B8A2",
+      "secondary_foreground": "#4A4036",
+      "accent": "#F2E8CF",
+      "accent_foreground": "#4A4036",
+      "muted": "#F5F2EB",
+      "muted_foreground": "#8C8478",
+      "border": "#E6E0D4",
+      "input": "#F5F2EB",
+      "ring": "#E6B8A2"
+    },
+    "gradients": {
+      "logo_particle": "linear-gradient(135deg, #8DA399 0%, #E6B8A2 100%)",
+      "subtle_overlay": "linear-gradient(to bottom, rgba(253,252,248,0) 0%, rgba(253,252,248,1) 100%)"
+    },
+    "theme_strategy": "Soft Light Mode (Default). Dark mode should be 'Warm Dark' (#1C1917 bg), not 'True Black'."
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-8 md:gap-16",
+      "element_gap": "gap-4"
+    },
+    "radius": {
+      "default": "rounded-2xl",
+      "button": "rounded-full",
+      "card": "rounded-3xl"
+    },
+    "grids": {
+      "auth_split": "grid grid-cols-1 lg:grid-cols-2 h-screen w-full overflow-hidden",
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-300 rounded-full px-8 py-6 text-lg font-bold",
+      "secondary": "bg-secondary/20 text-secondary-foreground hover:bg-secondary/30 border-0 rounded-full px-6 py-4 font-semibold",
+      "ghost": "hover:bg-muted text-muted-foreground hover:text-foreground rounded-full"
+    },
+    "inputs": {
+      "default": "bg-input/50 border-transparent focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-xl h-12 px-4 transition-all duration-200 placeholder:text-muted-foreground/70"
+    },
+    "cards": {
+      "glass": "bg-white/60 backdrop-blur-xl border border-white/40 shadow-[0_8px_32px_rgba(74,64,54,0.05)] rounded-3xl",
+      "solid": "bg-white border border-border shadow-sm rounded-2xl"
+    }
+  },
+  "visual_enhancers": {
+    "particles": {
+      "library": "react-tsparticles",
+      "config": {
+        "particles": {
+          "color": { "value": "#8DA399" },
+          "links": { "enable": true, "color": "#E6B8A2", "opacity": 0.4 },
+          "move": { "enable": true, "speed": 1 },
+          "number": { "value": 40 }
+        },
+        "interactivity": {
+          "events": { "onHover": { "enable": true, "mode": "repulse" } }
+        }
+      },
+      "usage": "Wrap the Logo component or use as a subtle background for the Auth Left Panel."
+    },
+    "glassmorphism": "Use backdrop-blur-md with bg-white/70 for overlays and sticky headers.",
+    "shadows": "Soft, diffuse shadows: shadow-[0_20px_40px_-15px_rgba(74,64,54,0.1)]"
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "auth_background",
+        "url": "https://images.unsplash.com/photo-1550135531-c750d8805ac4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxjb3p5JTIwYWVzdGhldGljJTIwd2FybSUyMGxpZ2h0JTIwY29mZmVlJTIwYm9va3MlMjBmcmllbmRzfGVufDB8fHx8MTc2ODU4MzU2Mnww&ixlib=rb-4.1.0&q=85",
+        "description": "Cozy book and coffee setting, warm tones."
+      },
+      {
+        "category": "auth_side_image",
+        "url": "https://images.unsplash.com/photo-1721775999121-7be73ba0e29f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHxjb3p5JTIwYWVzdGhldGljJTIwd2FybSUyMGxpZ2h0JTIwY29mZmVlJTIwYm9va3MlMjBmcmllbmRzfGVufDB8fHx8MTc2ODU4MzU2Mnww&ixlib=rb-4.1.0&q=85",
+        "description": "Coffee with latte art and candle, very cozy."
+      }
+    ],
+    "icons": "Use 'lucide-react' with rounded stroke endings (stroke-linecap='round')."
+  },
+  "pages": {
+    "login": {
+      "structure": "Split Screen. Left: Large cozy image with 'Wivly' logo + particle effect overlay. Right: Clean, centered form.",
+      "features": ["Email/Password Form", "Google Login Button (Custom styled)", "Forgot Password Link", "Sign Up Link"]
+    },
+    "signup": {
+      "structure": "Multi-step Wizard (AnimatePresence for transitions).",
+      "steps": [
+        { "id": 1, "title": "Welcome", "fields": ["full_name"] },
+        { "id": 2, "title": "Credentials", "fields": ["email", "password"] },
+        { "id": 3, "title": "About You", "fields": ["dob", "username"] },
+        { "id": 4, "title": "Style", "fields": ["profile_image", "tags"] }
+      ]
+    },
+    "home": {
+      "structure": "Placeholder dashboard with 'Welcome Home' message and particle background."
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: `npm install react-tsparticles tsparticles framer-motion lucide-react`",
+    "2. CONFIGURE TAILWIND: Update `tailwind.config.js` with the provided color palette and fonts.",
+    "3. CREATE COMPONENTS: Build `ParticleLogo`, `WizardForm`, `GlassCard`.",
+    "4. IMPLEMENT AUTH: Use the provided multi-step logic for signup. Ensure smooth transitions between steps using Framer Motion.",
+    "5. BACKEND: Ensure FastAPI endpoints match the frontend form fields (full_name, dob, tags, etc.).",
+    "6. CRITICAL: Do not use default Shadcn styling. Override radius to `rounded-2xl` or `rounded-3xl` and use the warm color palette.",
+    "7. TESTID: Add `data-testid` to all inputs and buttons (e.g., `login-email-input`, `signup-submit-btn`)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Avoid generic 'AI slop' designs. Be bold with spacing and softness.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary."
+  ]
+}
