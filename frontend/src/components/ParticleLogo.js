@@ -1,6 +1,6 @@
 import { useCallback } from "react";
 import Particles from "react-tsparticles";
-import { loadSlim } from "tsparticles-slim";
+import { loadSlim } from "@tsparticles/slim";
 
 const ParticleLogo = ({ logoUrl }) => {
   const particlesInit = useCallback(async engine => {
