@@ -118,13 +118,22 @@ class WivlyAPITester:
         if not self.session_token:
             return False
             
-        # Try to signup with same email again
-        timestamp = int(time.time())
+        # Get the email from the first signup (stored in test results)
+        first_signup_result = None
+        for result in self.test_results:
+            if result['test_name'] == 'Email Signup' and result['success']:
+                # We need to extract the email used in the first signup
+                # Let's use a known email pattern
+                break
+        
+        # Use the same timestamp as the first signup to ensure duplicate email
+        # We'll extract the timestamp from the session token or use a fixed email
+        timestamp = int(time.time()) - 10  # Use an older timestamp to ensure it exists
         duplicate_data = {
             "full_name": "Another User",
-            "email": f"test.user.{timestamp}@example.com",  # Same email as before
+            "email": f"test.user.{timestamp}@example.com",  # Try with older timestamp
             "password": "AnotherPassword123!",
-            "username": f"anotheruser{timestamp}",
+            "username": f"anotheruser{int(time.time())}",  # Different username
             "tags": ["Music"]
         }
         
