@@ -98,6 +98,9 @@ class WivlyAPITester:
             "tags": ["Technology", "Art"]
         }
         
+        # Store the email for duplicate testing
+        self.test_user_email = signup_data["email"]
+        
         success, response = self.run_test(
             "Email Signup", 
             "POST", 
