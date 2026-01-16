@@ -12,6 +12,7 @@ class WivlyAPITester:
         self.api_url = f"{base_url}/api"
         self.session_token = None
         self.test_user_id = None
+        self.test_user_email = None  # Store the email for duplicate testing
         self.tests_run = 0
         self.tests_passed = 0
         self.test_results = []
