@@ -1,0 +1,88 @@
+{
+  "summary": {
+    "total_tests": 11,
+    "passed_tests": 9,
+    "failed_tests": 2,
+    "success_rate": 81.81818181818183,
+    "timestamp": "2026-01-16T17:20:48.601323"
+  },
+  "test_results": [
+    {
+      "test_name": "Root API Endpoint",
+      "endpoint": "",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:42.843489"
+    },
+    {
+      "test_name": "Email Signup",
+      "endpoint": "auth/signup",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:43.605534"
+    },
+    {
+      "test_name": "Duplicate Email Signup (should fail)",
+      "endpoint": "auth/signup",
+      "success": false,
+      "details": "Expected 400, got 200",
+      "timestamp": "2026-01-16T17:20:44.360547"
+    },
+    {
+      "test_name": "Create Login Test User",
+      "endpoint": "auth/signup",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:45.117194"
+    },
+    {
+      "test_name": "Email Login",
+      "endpoint": "auth/login",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:45.371791"
+    },
+    {
+      "test_name": "Invalid Login (should fail)",
+      "endpoint": "auth/login",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:45.905541"
+    },
+    {
+      "test_name": "Get Current User",
+      "endpoint": "auth/me",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:46.436402"
+    },
+    {
+      "test_name": "Unauthorized Access (should fail)",
+      "endpoint": "auth/me",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:46.975180"
+    },
+    {
+      "test_name": "Google Callback Missing Session (should fail)",
+      "endpoint": "auth/google-callback",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:47.512056"
+    },
+    {
+      "test_name": "Logout",
+      "endpoint": "auth/logout",
+      "success": true,
+      "details": "",
+      "timestamp": "2026-01-16T17:20:48.063864"
+    },
+    {
+      "test_name": "Access after logout (should fail)",
+      "endpoint": "auth/me",
+      "success": false,
+      "details": "Expected 401, got 200",
+      "timestamp": "2026-01-16T17:20:48.100320"
+    }
+  ]
+}
